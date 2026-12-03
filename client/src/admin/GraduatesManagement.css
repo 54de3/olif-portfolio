@@ -1,0 +1,402 @@
+
+/* MAIN CONTAINER */
+.graduates-management {
+  width: 100%;
+  min-height: 100%;
+  padding: 25px;
+  color: #171321;
+  box-sizing: border-box;
+}
+
+.graduates-management * {
+  box-sizing: border-box;
+}
+
+/* HEADER */
+.graduates-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.graduates-header h2 {
+  font-size: 30px;
+  font-weight: 700;
+  margin: 0 0 8px;
+  color: #171321;
+}
+
+.graduates-header p {
+  color: #6b6478;
+  font-size: 15px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ADD BUTTON */
+.add-graduate-btn {
+  background: #7c3aed;
+  color: #ffffff;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.add-graduate-btn:hover {
+  background: #6d28d9;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(124, 58, 237, 0.25);
+}
+
+/* STATISTICS */
+.graduates-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.graduate-stat-card {
+  background: #ffffff;
+  border: 1px solid #e5def5;
+  border-radius: 18px;
+  padding: 35px;
+  box-shadow: 0 5px 20px rgba(80, 50, 130, 0.05);
+}
+
+.graduate-stat-card h3 {
+  color: #6b6478;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0 0 20px;
+}
+
+.graduate-stat-card strong {
+  color: #7c3aed;
+  font-size: 42px;
+  font-weight: 700;
+}
+
+/* ADD / EDIT FORM CARD */
+.graduates-management .graduate-form-card {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #e5def5;
+  border-radius: 16px;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 5px 20px rgba(80, 50, 130, 0.06);
+}
+
+.graduates-management .graduate-form-card h3 {
+  color: #211a2e;
+  font-size: 23px;
+  font-weight: 700;
+  margin: 0 0 25px;
+}
+
+/* FORM GRID */
+.graduate-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* FORM GROUP */
+.graduates-management .graduate-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.graduates-management .graduate-form-group label {
+  color: #393044;
+  font-size: 14px;
+  font-weight: 600;
+  display: block;
+}
+
+/* INPUT AND SELECT */
+.graduates-management .graduate-form-group input,
+.graduates-management .graduate-form-group select {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 15px;
+  border: 1px solid #ded7eb;
+  border-radius: 9px;
+  outline: none;
+  background: #ffffff;
+  color: #211a2e;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+.graduates-management .graduate-form-group input::placeholder {
+  color: #a39bad;
+}
+
+.graduates-management .graduate-form-group input:focus,
+.graduates-management .graduate-form-group select:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.1);
+}
+
+/* FORM BUTTONS */
+.graduate-form-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.graduate-form-actions button {
+  min-height: 45px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* SAVE BUTTON */
+.graduates-management .save-graduate-btn {
+  background: #7c3aed;
+  color: #ffffff;
+}
+
+.graduates-management .save-graduate-btn:hover {
+  background: #6d28d9;
+  transform: translateY(-1px);
+}
+
+/* CANCEL BUTTON */
+.graduates-management .cancel-graduate-btn {
+  background: #eee9f7;
+  color: #393044;
+}
+
+.graduates-management .cancel-graduate-btn:hover {
+  background: #e3dcf0;
+}
+
+.graduate-form-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* SEARCH */
+.graduates-search {
+  width: 100%;
+  max-width: 450px;
+  margin-bottom: 22px;
+}
+
+.graduates-management .graduates-search input {
+  width: 100%;
+  min-height: 48px;
+  padding: 13px 16px;
+  border: 1px solid #ded7eb;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #211a2e;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.graduates-management .graduates-search input:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.1);
+}
+
+/* EMPTY STATE */
+.graduates-empty {
+  background: #ffffff;
+  border: 1px solid #e5def5;
+  border-radius: 16px;
+  padding: 65px 20px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(80, 50, 130, 0.06);
+}
+
+.graduates-empty h3 {
+  font-size: 25px;
+  margin: 0 0 12px;
+  color: #211a2e;
+}
+
+.graduates-empty p {
+  color: #777087;
+  font-size: 16px;
+}
+
+/* ERROR */
+.graduate-error {
+  color: #b91c1c;
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* SUCCESS */
+.graduate-success {
+  color: #166534;
+  background: #dcfce7;
+  border: 1px solid #86efac;
+  padding: 14px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* TABLE WRAPPER */
+.graduates-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  background: #ffffff;
+  border: 1px solid #e5def5;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(80, 50, 130, 0.06);
+}
+
+/* TABLE */
+.graduates-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+.graduates-table th,
+.graduates-table td {
+  padding: 18px;
+  text-align: left;
+  border-bottom: 1px solid #eee9f7;
+  font-size: 14px;
+}
+
+.graduates-table th {
+  background: #f3efff;
+  color: #6d28d9;
+  font-weight: 600;
+}
+
+.graduates-table td {
+  color: #393044;
+}
+
+.graduates-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.graduates-table tbody tr:hover {
+  background: #f8f5ff;
+}
+
+.graduates-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ACTION BUTTONS */
+.graduate-action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.graduate-action-buttons button {
+  border: none;
+  border-radius: 7px;
+  padding: 9px 13px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.edit-graduate-btn {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+.edit-graduate-btn:hover {
+  background: #ddd6fe;
+}
+
+.delete-graduate-btn {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.delete-graduate-btn:hover {
+  background: #fecaca;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .graduates-management {
+    padding: 18px;
+  }
+
+  .graduates-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .graduates-header h2 {
+    font-size: 24px;
+  }
+
+  .add-graduate-btn {
+    width: 100%;
+  }
+
+  .graduate-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .graduates-management .graduate-form-card {
+    padding: 20px;
+  }
+
+  .graduate-form-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .graduate-form-actions button {
+    width: 100%;
+  }
+
+  .graduate-stat-card {
+    padding: 25px;
+  }
+
+  .graduates-empty {
+    padding: 45px 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .graduates-header h2 {
+    font-size: 21px;
+  }
+
+  .graduates-header p {
+    font-size: 13px;
+  }
+
+  .graduates-management .graduate-form-card h3 {
+    font-size: 20px;
+  }
+}

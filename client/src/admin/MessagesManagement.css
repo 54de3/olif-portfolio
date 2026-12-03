@@ -1,0 +1,254 @@
+
+.messages-management {
+  width: 100%;
+  padding: 20px;
+  color: #222;
+}
+
+.messages-management h2 {
+  margin-bottom: 8px;
+}
+
+.messages-management > p {
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.messages-search {
+  margin: 20px 0;
+}
+
+.messages-search input {
+  width: 100%;
+  max-width: 500px;
+  padding: 13px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.messages-search input:focus {
+  border-color: #6c4cff;
+  box-shadow: 0 0 0 3px rgba(108, 76, 255, 0.1);
+}
+
+.messages-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.message-card {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.message-card h3 {
+  margin-bottom: 15px;
+  color: #25213a;
+  overflow-wrap: anywhere;
+}
+
+.message-card p {
+  margin: 10px 0;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.read-status {
+  color: #16834a;
+  font-weight: 600;
+}
+
+.unread-status {
+  color: #d97706;
+  font-weight: 600;
+}
+
+.message-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+
+.message-actions button,
+.message-modal-content button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 7px;
+  background: #6c4cff;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.message-actions button:hover,
+.message-modal-content button:hover {
+  opacity: 0.85;
+}
+
+.message-actions button:last-child {
+  background: #dc3545;
+}
+
+.message-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.message-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 9999;
+}
+
+.message-modal-content {
+  background: white;
+  width: 100%;
+  max-width: 600px;
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.message-modal-content h2 {
+  margin: 20px 0;
+  overflow-wrap: anywhere;
+}
+
+.message-modal-content p {
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+
+.full-message {
+  background: #f5f5f8;
+  padding: 18px;
+  border-radius: 8px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+}
+
+.message-modal-content button {
+  margin: 8px 8px 0 0;
+}
+
+@media (max-width: 600px) {
+  .messages-management {
+    padding: 12px;
+  }
+
+  .messages-list {
+    grid-template-columns: 1fr;
+  }
+
+  .message-modal-content {
+    padding: 18px;
+  }
+}
+.message-filter {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 15px 0 20px;
+}
+
+
+.message-filter {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 15px 0 20px;
+}
+
+.message-filter button {
+  padding: 10px 18px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  background: white;
+  color: #333;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.message-filter button.active {
+  background: #6c4cff;
+  color: white;
+  border-color: #6c4cff;
+}
+
+.message-filter button:hover {
+  border-color: #6c4cff;
+}
+
+/* ================= MESSAGES PAGINATION ================= */
+
+.messages-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 25px 0 15px;
+}
+
+.messages-pagination button {
+  min-width: 40px;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  background: white;
+  color: #333;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.messages-pagination button:hover:not(:disabled) {
+  background: #6c4cff;
+  color: white;
+  border-color: #6c4cff;
+}
+
+.messages-pagination button.active {
+  background: #6c4cff;
+  color: white;
+  border-color: #6c4cff;
+}
+
+.messages-pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination-info {
+  text-align: center;
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* Responsive Pagination */
+
+@media (max-width: 480px) {
+  .messages-pagination {
+    gap: 5px;
+  }
+
+  .messages-pagination button {
+    min-width: 35px;
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+}
